@@ -1,0 +1,23 @@
+# Build artifacts
+.build/
+.build.*/
+
+# Xcode
+*.xcworkspace
+*.xcuserdata
+DerivedData/
+
+# Packaged app
+DesktopFolders.app/
+DesktopFolders.zip
+*.dmg
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# SwiftPM
+Package.resolved
+.swiftpm/xcode/xcuserdata/
